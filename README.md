@@ -1,3 +1,6 @@
+<!-- moved-to-skills -->
+> **This repository has moved.** The skill now lives in [`amrtawfik160/skills`](https://github.com/amrtawfik160/skills/tree/main/skills/glass-reel). This repository is archived and no longer updated. Install with `npx skills add amrtawfik160/skills --skill glass-reel`.
+
 # glass-reel
 
 A [Claude Code](https://claude.com/claude-code) skill that makes vertical 9:16 news-explainer reels (Instagram Reels, TikTok, Shorts) in a calm, glossy motion-design look: light-grey and near-black sections, chrome and glass 3D objects, frost, tall condensed numbers, and one small spoken word as the caption.
